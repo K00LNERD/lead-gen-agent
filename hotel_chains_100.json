@@ -1,0 +1,794 @@
+[
+  {
+    "name": "Taj Hotels",
+    "hq": "Mumbai, India",
+    "properties": 100,
+    "website": "https://www.tajhotels.com",
+    "segment": "Luxury",
+    "region": "India"
+  },
+  {
+    "name": "Oberoi Hotels & Resorts",
+    "hq": "Delhi, India",
+    "properties": 30,
+    "website": "https://www.oberoihotels.com",
+    "segment": "Luxury",
+    "region": "India"
+  },
+  {
+    "name": "ITC Hotels",
+    "hq": "Gurugram, India",
+    "properties": 100,
+    "website": "https://www.itchotels.com",
+    "segment": "Luxury",
+    "region": "India"
+  },
+  {
+    "name": "Lemon Tree Hotels",
+    "hq": "Delhi, India",
+    "properties": 100,
+    "website": "https://www.lemontreehotels.com",
+    "segment": "Midscale",
+    "region": "India"
+  },
+  {
+    "name": "Ginger Hotels",
+    "hq": "Mumbai, India",
+    "properties": 85,
+    "website": "https://www.gingerhotels.com",
+    "segment": "Budget",
+    "region": "India"
+  },
+  {
+    "name": "Fortune Hotels",
+    "hq": "Gurugram, India",
+    "properties": 50,
+    "website": "https://www.fortunehotels.in",
+    "segment": "Midscale",
+    "region": "India"
+  },
+  {
+    "name": "The Leela Palaces, Hotels and Resorts",
+    "hq": "Mumbai, India",
+    "properties": 12,
+    "website": "https://www.theleela.com",
+    "segment": "Luxury",
+    "region": "India"
+  },
+  {
+    "name": "Sterling Holiday Resorts",
+    "hq": "Chennai, India",
+    "properties": 40,
+    "website": "https://www.sterlingholidays.com",
+    "segment": "Midscale",
+    "region": "India"
+  },
+  {
+    "name": "Sarovar Hotels",
+    "hq": "Mumbai, India",
+    "properties": 90,
+    "website": "https://www.sarovarhotels.com",
+    "segment": "Midscale",
+    "region": "India"
+  },
+  {
+    "name": "Royal Orchid Hotels",
+    "hq": "Bengaluru, India",
+    "properties": 70,
+    "website": "https://www.royalorchidhotels.com",
+    "segment": "Midscale",
+    "region": "India"
+  },
+  {
+    "name": "Jumeirah Group",
+    "hq": "Dubai, UAE",
+    "properties": 26,
+    "website": "https://www.jumeirah.com",
+    "segment": "Luxury",
+    "region": "GCC"
+  },
+  {
+    "name": "Rotana Hotel Management Corporation",
+    "hq": "Abu Dhabi, UAE",
+    "properties": 70,
+    "website": "https://www.rotana.com",
+    "segment": "Luxury",
+    "region": "GCC"
+  },
+  {
+    "name": "Emaar Hospitality Group",
+    "hq": "Dubai, UAE",
+    "properties": 20,
+    "website": "https://www.emaarhospitality.com",
+    "segment": "Luxury",
+    "region": "GCC"
+  },
+  {
+    "name": "Time Hotels",
+    "hq": "Dubai, UAE",
+    "properties": 15,
+    "website": "https://www.timehotels.com",
+    "segment": "Midscale",
+    "region": "GCC"
+  },
+  {
+    "name": "Centro Hotels",
+    "hq": "Abu Dhabi, UAE",
+    "properties": 15,
+    "website": "https://www.rotana.com",
+    "segment": "Budget",
+    "region": "GCC"
+  },
+  {
+    "name": "Habtoor Hospitality",
+    "hq": "Dubai, UAE",
+    "properties": 7,
+    "website": "https://www.habtoorhospitality.com",
+    "segment": "Luxury",
+    "region": "GCC"
+  },
+  {
+    "name": "Millennium Hotels and Resorts MEA",
+    "hq": "Dubai, UAE",
+    "properties": 50,
+    "website": "https://www.millenniumhotels.com",
+    "segment": "Midscale",
+    "region": "GCC"
+  },
+  {
+    "name": "Al Habtoor Group",
+    "hq": "Dubai, UAE",
+    "properties": 8,
+    "website": "https://www.habtoor.com",
+    "segment": "Luxury",
+    "region": "GCC"
+  },
+  {
+    "name": "Dyar Hotels and Resorts",
+    "hq": "Madinah, Saudi Arabia",
+    "properties": 6,
+    "website": "https://www.dyarhotels.com",
+    "segment": "Luxury",
+    "region": "GCC"
+  },
+  {
+    "name": "Warwick Hotels and Resorts",
+    "hq": "Dubai, UAE",
+    "properties": 50,
+    "website": "https://www.warwickhotels.com",
+    "segment": "Luxury",
+    "region": "GCC"
+  },
+  {
+    "name": "Marriott International",
+    "hq": "Bethesda, USA",
+    "properties": 8000,
+    "website": "https://www.marriott.com",
+    "segment": "Luxury",
+    "region": "Global"
+  },
+  {
+    "name": "Hilton Worldwide",
+    "hq": "McLean, USA",
+    "properties": 7000,
+    "website": "https://www.hilton.com",
+    "segment": "Luxury",
+    "region": "Global"
+  },
+  {
+    "name": "IHG Hotels & Resorts",
+    "hq": "Denham, UK",
+    "properties": 6000,
+    "website": "https://www.ihg.com",
+    "segment": "Midscale",
+    "region": "Global"
+  },
+  {
+    "name": "Accor",
+    "hq": "Issy-les-Moulineaux, France",
+    "properties": 5300,
+    "website": "https://www.accor.com",
+    "segment": "Midscale",
+    "region": "Global"
+  },
+  {
+    "name": "Hyatt Hotels Corporation",
+    "hq": "Chicago, USA",
+    "properties": 1200,
+    "website": "https://www.hyatt.com",
+    "segment": "Luxury",
+    "region": "Global"
+  },
+  {
+    "name": "Wyndham Hotels & Resorts",
+    "hq": "Parsippany, USA",
+    "properties": 9000,
+    "website": "https://www.wyndhamhotels.com",
+    "segment": "Budget",
+    "region": "Global"
+  },
+  {
+    "name": "Radisson Hotel Group",
+    "hq": "Brussels, Belgium",
+    "properties": 1100,
+    "website": "https://www.radissonhotels.com",
+    "segment": "Midscale",
+    "region": "Global"
+  },
+  {
+    "name": "Best Western Hotels & Resorts",
+    "hq": "Phoenix, USA",
+    "properties": 4500,
+    "website": "https://www.bestwestern.com",
+    "segment": "Midscale",
+    "region": "Global"
+  },
+  {
+    "name": "Choice Hotels International",
+    "hq": "Rockville, USA",
+    "properties": 7500,
+    "website": "https://www.choicehotels.com",
+    "segment": "Budget",
+    "region": "Global"
+  },
+  {
+    "name": "Four Seasons Hotels and Resorts",
+    "hq": "Toronto, Canada",
+    "properties": 120,
+    "website": "https://www.fourseasons.com",
+    "segment": "Luxury",
+    "region": "Global"
+  },
+  {
+    "name": "Shangri-La Group",
+    "hq": "Hong Kong, China",
+    "properties": 100,
+    "website": "https://www.shangri-la.com",
+    "segment": "Luxury",
+    "region": "Asia"
+  },
+  {
+    "name": "Minor Hotels",
+    "hq": "Bangkok, Thailand",
+    "properties": 530,
+    "website": "https://www.minorhotels.com",
+    "segment": "Luxury",
+    "region": "Global"
+  },
+  {
+    "name": "Centara Hotels & Resorts",
+    "hq": "Bangkok, Thailand",
+    "properties": 80,
+    "website": "https://www.centarahotelsresorts.com",
+    "segment": "Midscale",
+    "region": "Asia"
+  },
+  {
+    "name": "Dusit International",
+    "hq": "Bangkok, Thailand",
+    "properties": 50,
+    "website": "https://www.dusit.com",
+    "segment": "Luxury",
+    "region": "Asia"
+  },
+  {
+    "name": "Pan Pacific Hotels Group",
+    "hq": "Singapore",
+    "properties": 50,
+    "website": "https://www.panpacific.com",
+    "segment": "Luxury",
+    "region": "Asia"
+  },
+  {
+    "name": "Ascott Limited",
+    "hq": "Singapore",
+    "properties": 900,
+    "website": "https://www.the-ascott.com",
+    "segment": "Midscale",
+    "region": "Global"
+  },
+  {
+    "name": "Langham Hospitality Group",
+    "hq": "Hong Kong, China",
+    "properties": 30,
+    "website": "https://www.langhamhospitalitygroup.com",
+    "segment": "Luxury",
+    "region": "Global"
+  },
+  {
+    "name": "Mandarin Oriental Hotel Group",
+    "hq": "Hong Kong, China",
+    "properties": 35,
+    "website": "https://www.mandarinoriental.com",
+    "segment": "Luxury",
+    "region": "Global"
+  },
+  {
+    "name": "Peninsula Hotels",
+    "hq": "Hong Kong, China",
+    "properties": 10,
+    "website": "https://www.peninsula.com",
+    "segment": "Luxury",
+    "region": "Global"
+  },
+  {
+    "name": "Jin Jiang International",
+    "hq": "Shanghai, China",
+    "properties": 10000,
+    "website": "https://www.jinjianghotels.com",
+    "segment": "Budget",
+    "region": "Asia"
+  },
+  {
+    "name": "Park Hotel Group",
+    "hq": "Singapore",
+    "properties": 15,
+    "website": "https://www.parkhotelgroup.com",
+    "segment": "Midscale",
+    "region": "Asia"
+  },
+  {
+    "name": "Banyan Tree Group",
+    "hq": "Singapore",
+    "properties": 60,
+    "website": "https://www.banyantree.com",
+    "segment": "Luxury",
+    "region": "Global"
+  },
+  {
+    "name": "Outrigger Hospitality Group",
+    "hq": "Honolulu, USA",
+    "properties": 30,
+    "website": "https://www.outrigger.com",
+    "segment": "Midscale",
+    "region": "Asia"
+  },
+  {
+    "name": "Aman Resorts",
+    "hq": "Singapore",
+    "properties": 34,
+    "website": "https://www.aman.com",
+    "segment": "Luxury",
+    "region": "Global"
+  },
+  {
+    "name": "Six Senses",
+    "hq": "Bangkok, Thailand",
+    "properties": 20,
+    "website": "https://www.sixsenses.com",
+    "segment": "Luxury",
+    "region": "Global"
+  },
+  {
+    "name": "Capella Hotel Group",
+    "hq": "Singapore",
+    "properties": 8,
+    "website": "https://www.capellahotels.com",
+    "segment": "Luxury",
+    "region": "Global"
+  },
+  {
+    "name": "Ovolo Hotels",
+    "hq": "Hong Kong, China",
+    "properties": 10,
+    "website": "https://www.ovolohotels.com",
+    "segment": "Boutique",
+    "region": "Asia"
+  },
+  {
+    "name": "Hoshino Resorts",
+    "hq": "Tokyo, Japan",
+    "properties": 50,
+    "website": "https://www.hoshinoresorts.com",
+    "segment": "Luxury",
+    "region": "Asia"
+  },
+  {
+    "name": "Prince Hotels",
+    "hq": "Tokyo, Japan",
+    "properties": 50,
+    "website": "https://www.princehotels.com",
+    "segment": "Midscale",
+    "region": "Asia"
+  },
+  {
+    "name": "Fujita Kanko",
+    "hq": "Tokyo, Japan",
+    "properties": 30,
+    "website": "https://www.fujita-kanko.com",
+    "segment": "Midscale",
+    "region": "Asia"
+  },
+  {
+    "name": "NH Hotel Group",
+    "hq": "Madrid, Spain",
+    "properties": 350,
+    "website": "https://www.nh-hotels.com",
+    "segment": "Midscale",
+    "region": "Europe"
+  },
+  {
+    "name": "Melia Hotels International",
+    "hq": "Palma, Spain",
+    "properties": 380,
+    "website": "https://www.melia.com",
+    "segment": "Luxury",
+    "region": "Global"
+  },
+  {
+    "name": "Barcelo Hotel Group",
+    "hq": "Palma, Spain",
+    "properties": 250,
+    "website": "https://www.barcelo.com",
+    "segment": "Midscale",
+    "region": "Global"
+  },
+  {
+    "name": "Riu Hotels & Resorts",
+    "hq": "Palma, Spain",
+    "properties": 100,
+    "website": "https://www.riu.com",
+    "segment": "Midscale",
+    "region": "Global"
+  },
+  {
+    "name": "Iberostar Hotels & Resorts",
+    "hq": "Palma, Spain",
+    "properties": 100,
+    "website": "https://www.iberostar.com",
+    "segment": "Luxury",
+    "region": "Global"
+  },
+  {
+    "name": "Kempinski Hotels",
+    "hq": "Geneva, Switzerland",
+    "properties": 80,
+    "website": "https://www.kempinski.com",
+    "segment": "Luxury",
+    "region": "Global"
+  },
+  {
+    "name": "Dorchester Collection",
+    "hq": "London, UK",
+    "properties": 9,
+    "website": "https://www.dorchestercollection.com",
+    "segment": "Luxury",
+    "region": "Europe"
+  },
+  {
+    "name": "Firmdale Hotels",
+    "hq": "London, UK",
+    "properties": 10,
+    "website": "https://www.firmdalehotels.com",
+    "segment": "Boutique",
+    "region": "Europe"
+  },
+  {
+    "name": "CitizenM",
+    "hq": "Amsterdam, Netherlands",
+    "properties": 30,
+    "website": "https://www.citizenm.com",
+    "segment": "Boutique",
+    "region": "Global"
+  },
+  {
+    "name": "Motel One",
+    "hq": "Munich, Germany",
+    "properties": 80,
+    "website": "https://www.motel-one.com",
+    "segment": "Budget",
+    "region": "Europe"
+  },
+  {
+    "name": "Scandic Hotels",
+    "hq": "Stockholm, Sweden",
+    "properties": 280,
+    "website": "https://www.scandichotels.com",
+    "segment": "Midscale",
+    "region": "Europe"
+  },
+  {
+    "name": "Sokos Hotels",
+    "hq": "Helsinki, Finland",
+    "properties": 50,
+    "website": "https://www.sokoshotels.fi",
+    "segment": "Midscale",
+    "region": "Europe"
+  },
+  {
+    "name": "Pandox",
+    "hq": "Stockholm, Sweden",
+    "properties": 150,
+    "website": "https://www.pandox.se",
+    "segment": "Midscale",
+    "region": "Europe"
+  },
+  {
+    "name": "Leonardo Hotels",
+    "hq": "Berlin, Germany",
+    "properties": 200,
+    "website": "https://www.leonardo-hotels.com",
+    "segment": "Midscale",
+    "region": "Europe"
+  },
+  {
+    "name": "B&B Hotels",
+    "hq": "Brest, France",
+    "properties": 600,
+    "website": "https://www.hotel-bb.com",
+    "segment": "Budget",
+    "region": "Europe"
+  },
+  {
+    "name": "Louvre Hotels Group",
+    "hq": "Paris, France",
+    "properties": 1500,
+    "website": "https://www.louvrehotels.com",
+    "segment": "Budget",
+    "region": "Global"
+  },
+  {
+    "name": "Ennismore",
+    "hq": "London, UK",
+    "properties": 100,
+    "website": "https://www.ennismore.com",
+    "segment": "Boutique",
+    "region": "Global"
+  },
+  {
+    "name": "Omni Hotels & Resorts",
+    "hq": "Dallas, USA",
+    "properties": 50,
+    "website": "https://www.omnihotels.com",
+    "segment": "Luxury",
+    "region": "North America"
+  },
+  {
+    "name": "Loews Hotels",
+    "hq": "New York, USA",
+    "properties": 25,
+    "website": "https://www.loewshotels.com",
+    "segment": "Luxury",
+    "region": "North America"
+  },
+  {
+    "name": "Kimpton Hotels & Restaurants",
+    "hq": "San Francisco, USA",
+    "properties": 70,
+    "website": "https://www.kimptonhotels.com",
+    "segment": "Boutique",
+    "region": "North America"
+  },
+  {
+    "name": "Graduate Hotels",
+    "hq": "Nashville, USA",
+    "properties": 30,
+    "website": "https://www.graduatehotels.com",
+    "segment": "Boutique",
+    "region": "North America"
+  },
+  {
+    "name": "Drury Hotels",
+    "hq": "St. Louis, USA",
+    "properties": 150,
+    "website": "https://www.druryhotels.com",
+    "segment": "Midscale",
+    "region": "North America"
+  },
+  {
+    "name": "Red Roof Inn",
+    "hq": "Columbus, USA",
+    "properties": 600,
+    "website": "https://www.redroof.com",
+    "segment": "Budget",
+    "region": "North America"
+  },
+  {
+    "name": "Extended Stay America",
+    "hq": "Charlotte, USA",
+    "properties": 650,
+    "website": "https://www.esa.com",
+    "segment": "Budget",
+    "region": "North America"
+  },
+  {
+    "name": "Sonesta International Hotels",
+    "hq": "Newton, USA",
+    "properties": 1200,
+    "website": "https://www.sonesta.com",
+    "segment": "Midscale",
+    "region": "North America"
+  },
+  {
+    "name": "Highgate",
+    "hq": "New York, USA",
+    "properties": 150,
+    "website": "https://www.highgate.com",
+    "segment": "Luxury",
+    "region": "North America"
+  },
+  {
+    "name": "Auberge Resorts Collection",
+    "hq": "Mill Valley, USA",
+    "properties": 25,
+    "website": "https://www.aubergeresorts.com",
+    "segment": "Luxury",
+    "region": "North America"
+  },
+  {
+    "name": "Rosewood Hotel Group",
+    "hq": "Hong Kong, China",
+    "properties": 30,
+    "website": "https://www.rosewoodhotels.com",
+    "segment": "Luxury",
+    "region": "Global"
+  },
+  {
+    "name": "Belmond",
+    "hq": "London, UK",
+    "properties": 45,
+    "website": "https://www.belmond.com",
+    "segment": "Luxury",
+    "region": "Global"
+  },
+  {
+    "name": "Langham Hotels",
+    "hq": "Hong Kong, China",
+    "properties": 15,
+    "website": "https://www.langhamhotels.com",
+    "segment": "Luxury",
+    "region": "Global"
+  },
+  {
+    "name": "Dusit Thani",
+    "hq": "Bangkok, Thailand",
+    "properties": 30,
+    "website": "https://www.dusit.com",
+    "segment": "Luxury",
+    "region": "Asia"
+  },
+  {
+    "name": "Taj GVK",
+    "hq": "Hyderabad, India",
+    "properties": 7,
+    "website": "https://www.tajgvk.in",
+    "segment": "Luxury",
+    "region": "India"
+  },
+  {
+    "name": "Clarks Inn",
+    "hq": "Delhi, India",
+    "properties": 60,
+    "website": "https://www.clarksinn.in",
+    "segment": "Midscale",
+    "region": "India"
+  },
+  {
+    "name": "Keys Hotels",
+    "hq": "Mumbai, India",
+    "properties": 20,
+    "website": "https://www.keyshotels.com",
+    "segment": "Midscale",
+    "region": "India"
+  },
+  {
+    "name": "Fern Hotels",
+    "hq": "Mumbai, India",
+    "properties": 80,
+    "website": "https://www.fernhotels.com",
+    "segment": "Midscale",
+    "region": "India"
+  },
+  {
+    "name": "Sayaji Hotels",
+    "hq": "Indore, India",
+    "properties": 15,
+    "website": "https://www.sayajihotels.com",
+    "segment": "Luxury",
+    "region": "India"
+  },
+  {
+    "name": "Concept Hospitality",
+    "hq": "Mumbai, India",
+    "properties": 85,
+    "website": "https://www.concept-hospitality.com",
+    "segment": "Midscale",
+    "region": "India"
+  },
+  {
+    "name": "Golden Tulip",
+    "hq": "Amersfoort, Netherlands",
+    "properties": 200,
+    "website": "https://www.goldentulip.com",
+    "segment": "Midscale",
+    "region": "Global"
+  },
+  {
+    "name": "Swiss-Belhotel International",
+    "hq": "Hong Kong, China",
+    "properties": 125,
+    "website": "https://www.swiss-belhotel.com",
+    "segment": "Midscale",
+    "region": "Global"
+  },
+  {
+    "name": "Gloria Hotels & Resorts",
+    "hq": "Dubai, UAE",
+    "properties": 6,
+    "website": "https://www.gloria-hotels.com",
+    "segment": "Midscale",
+    "region": "GCC"
+  },
+  {
+    "name": "Centro by Rotana",
+    "hq": "Abu Dhabi, UAE",
+    "properties": 18,
+    "website": "https://www.rotana.com",
+    "segment": "Budget",
+    "region": "GCC"
+  },
+  {
+    "name": "Address Hotels + Resorts",
+    "hq": "Dubai, UAE",
+    "properties": 10,
+    "website": "https://www.addresshotels.com",
+    "segment": "Luxury",
+    "region": "GCC"
+  },
+  {
+    "name": "Vida Hotels and Resorts",
+    "hq": "Dubai, UAE",
+    "properties": 6,
+    "website": "https://www.vidahotels.com",
+    "segment": "Boutique",
+    "region": "GCC"
+  },
+  {
+    "name": "Rove Hotels",
+    "hq": "Dubai, UAE",
+    "properties": 9,
+    "website": "https://www.rovehotels.com",
+    "segment": "Budget",
+    "region": "GCC"
+  },
+  {
+    "name": "Dan Hotels",
+    "hq": "Tel Aviv, Israel",
+    "properties": 14,
+    "website": "https://www.danhotels.com",
+    "segment": "Luxury",
+    "region": "GCC"
+  },
+  {
+    "name": "Isrotel",
+    "hq": "Tel Aviv, Israel",
+    "properties": 20,
+    "website": "https://www.isrotel.com",
+    "segment": "Luxury",
+    "region": "GCC"
+  },
+  {
+    "name": "Brown Hotels",
+    "hq": "Tel Aviv, Israel",
+    "properties": 25,
+    "website": "https://www.brownhotels.com",
+    "segment": "Boutique",
+    "region": "GCC"
+  },
+  {
+    "name": "Fattal Hotels",
+    "hq": "Tel Aviv, Israel",
+    "properties": 200,
+    "website": "https://www.fattal-hotels.com",
+    "segment": "Midscale",
+    "region": "Global"
+  },
+  {
+    "name": "Taj Safaris",
+    "hq": "Mumbai, India",
+    "properties": 5,
+    "website": "https://www.tajhotels.com",
+    "segment": "Luxury",
+    "region": "India"
+  }
+]

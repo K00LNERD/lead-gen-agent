@@ -28,12 +28,12 @@ class Briefing:
         if not gemini_key:
             raise ValueError("GEMINI_API_KEY environment variable is not set")
         
-        # Configure LangChain ChatGoogleGenerativeAI
+        # Configure LangChain ChatGoogleGenerativeAI with retries for rate-limiting
         self.llm = ChatGoogleGenerativeAI(
-            model="gemini-2.5-flash",
+            model="gemini-1.5-flash",
             temperature=0,
             google_api_key=gemini_key,
-            max_retries=0
+            max_retries=6
         )
 
     def _get_category_prompt(self, category: str) -> str:
@@ -202,14 +202,17 @@ class Briefing:
                 logger.info(f"No data available for {data_field}")
                 state[briefing_key] = ""
 
-        # Process briefings in parallel with rate limiting
+        # Process briefings sequentially with rate limiting
         if briefing_tasks:
-            briefing_semaphore = asyncio.Semaphore(2)  # Limit to 2 concurrent briefings
+            briefing_semaphore = asyncio.Semaphore(1)  # Limit to 1 concurrent briefing
             
             async def process_briefing(task: Dict[str, Any]) -> Dict[str, Any]:
                 """Process a single briefing with rate limiting."""
                 async with briefing_semaphore:
                     result = {'content': ''}
+                    
+                    # Add a delay between API requests to avoid rate limits
+                    await asyncio.sleep(3.0)
                     
                     # Consume events from briefing generation
                     # Exceptions will propagate immediately (no catching)

@@ -3,7 +3,7 @@ import os
 from typing import Dict
 
 from langchain_core.messages import AIMessage
-from langchain_openai import ChatOpenAI
+from langchain_google_genai import ChatGoogleGenerativeAI
 from langchain_core.prompts import ChatPromptTemplate
 from langchain_core.output_parsers import StrOutputParser
 
@@ -14,7 +14,9 @@ from ..prompts import (
     EDITOR_SYSTEM_MESSAGE,
     COMPILE_CONTENT_PROMPT,
     CONTENT_SWEEP_SYSTEM_MESSAGE,
-    CONTENT_SWEEP_PROMPT
+    CONTENT_SWEEP_PROMPT,
+    COMPILE_CONTENT_WITH_HOSTBOOKS_PROMPT,
+    CONTENT_SWEEP_WITH_HOSTBOOKS_PROMPT
 )
 
 logger = logging.getLogger(__name__)
@@ -23,16 +25,16 @@ class Editor:
     """Compiles individual section briefings into a cohesive final report."""
     
     def __init__(self) -> None:
-        openai_key = os.getenv("OPENAI_API_KEY")
-        if not openai_key:
-            raise ValueError("OPENAI_API_KEY environment variable is not set")
+        gemini_key = os.getenv("GEMINI_API_KEY")
+        if not gemini_key:
+            raise ValueError("GEMINI_API_KEY environment variable is not set")
         
-        # Configure LangChain ChatOpenAI
-        self.llm = ChatOpenAI(
-            model="gpt-4o",
+        # Configure LangChain ChatGoogleGenerativeAI with retries for rate-limiting
+        self.llm = ChatGoogleGenerativeAI(
+            model="gemini-1.5-flash",
             temperature=0,
-            streaming=True,
-            api_key=openai_key
+            google_api_key=gemini_key,
+            max_retries=6
         )
         
         # Initialize context dictionary
@@ -135,6 +137,17 @@ class Editor:
                 logger.error("Final report is empty!")
                 return ""
             
+            # Save HostBooks profile if company is HostBooks
+            company_lower = state.get('company', '').lower()
+            if 'hostbooks' in company_lower:
+                profile_path = os.path.join(os.path.dirname(os.path.dirname(__file__)), 'hostbooks_profile.md')
+                try:
+                    with open(profile_path, 'w', encoding='utf-8') as f:
+                        f.write(final_report)
+                    logger.info(f"Saved HostBooks profile to {profile_path}")
+                except Exception as e:
+                    logger.error(f"Failed to save HostBooks profile: {e}")
+
             # Update state with the final report
             state['report'] = final_report
             state['status'] = "editor_complete"
@@ -160,21 +173,44 @@ class Editor:
             reference_text = format_references_section(references, reference_info, reference_titles)
             logger.info(f"Added {len(references)} references during compilation")
         
+        # Check if we should use HostBooks Sales Alignment prompt
+        company_lower = self.context.get("company", "").lower()
+        use_hostbooks_alignment = False
+        hostbooks_profile = ""
+        
+        if "hostbooks" not in company_lower:
+            # Check if hostbooks_profile.md exists in backend directory
+            profile_path = os.path.join(os.path.dirname(os.path.dirname(__file__)), 'hostbooks_profile.md')
+            if os.path.exists(profile_path):
+                try:
+                    with open(profile_path, 'r', encoding='utf-8') as f:
+                        hostbooks_profile = f.read()
+                    use_hostbooks_alignment = True
+                    logger.info("HostBooks profile found. Using HostBooks B2B Sales Alignment compilation prompt.")
+                except Exception as e:
+                    logger.error(f"Failed to read HostBooks profile: {e}")
+                    
+        prompt_template = COMPILE_CONTENT_WITH_HOSTBOOKS_PROMPT if use_hostbooks_alignment else COMPILE_CONTENT_PROMPT
+
         # Create LCEL chain for compilation
         compile_prompt = ChatPromptTemplate.from_messages([
             ("system", EDITOR_SYSTEM_MESSAGE),
-            ("user", COMPILE_CONTENT_PROMPT)
+            ("user", prompt_template)
         ])
         
         chain = compile_prompt | self.llm | StrOutputParser()
         
         try:
-            initial_report = await chain.ainvoke({
+            input_args = {
                 "company": self.context["company"],
                 "industry": self.context["industry"],
                 "hq_location": self.context["hq_location"],
                 "combined_content": combined_content
-            })
+            }
+            if use_hostbooks_alignment:
+                input_args["hostbooks_profile"] = hostbooks_profile
+                
+            initial_report = await chain.ainvoke(input_args)
             
             # Append references section
             if reference_text:
@@ -187,10 +223,20 @@ class Editor:
         
     async def content_sweep(self, content: str):
         """Sweep the content for any redundant information using LCEL streaming and yield events."""
+        company_lower = self.context.get("company", "").lower()
+        use_hostbooks_alignment = False
+        
+        if "hostbooks" not in company_lower:
+            profile_path = os.path.join(os.path.dirname(os.path.dirname(__file__)), 'hostbooks_profile.md')
+            if os.path.exists(profile_path):
+                use_hostbooks_alignment = True
+                
+        sweep_prompt_template = CONTENT_SWEEP_WITH_HOSTBOOKS_PROMPT if use_hostbooks_alignment else CONTENT_SWEEP_PROMPT
+
         # Create LCEL chain for content sweep
         sweep_prompt = ChatPromptTemplate.from_messages([
             ("system", CONTENT_SWEEP_SYSTEM_MESSAGE),
-            ("user", CONTENT_SWEEP_PROMPT)
+            ("user", sweep_prompt_template)
         ])
         
         chain = sweep_prompt | self.llm | StrOutputParser()

@@ -1,0 +1,317 @@
+[
+  {
+    "name": "Biryani Blues",
+    "hq": "Gurgaon, India",
+    "outlets": 65,
+    "revenue": "₹115 Crores (Source: Tofler)",
+    "website": "https://www.biryaniblues.com",
+    "category": "QSR",
+    "region": "India"
+  },
+  {
+    "name": "Bikkgane Biryani",
+    "hq": "New Delhi, India",
+    "outlets": 35,
+    "revenue": "₹88 Crores (Source: Tracxn)",
+    "website": "https://www.bikkganebiryani.com",
+    "category": "QSR",
+    "region": "India"
+  },
+  {
+    "name": "Wow! China",
+    "hq": "Kolkata, India",
+    "outlets": 90,
+    "revenue": "₹210 Crores (Source: Tofler)",
+    "website": "https://wowchina.in",
+    "category": "QSR",
+    "region": "India"
+  },
+  {
+    "name": "Burger Singh",
+    "hq": "Gurgaon, India",
+    "outlets": 120,
+    "revenue": "₹185 Crores (Source: Tofler)",
+    "website": "https://www.burgersinghonline.com",
+    "category": "QSR",
+    "region": "India"
+  },
+  {
+    "name": "Chaayos",
+    "hq": "New Delhi, India",
+    "outlets": 200,
+    "revenue": "₹280 Crores (Source: Tofler)",
+    "website": "https://www.chaayos.com",
+    "category": "Cafe",
+    "region": "India"
+  },
+  {
+    "name": "EatFit",
+    "hq": "Bengaluru, India",
+    "outlets": 50,
+    "revenue": "₹250 Crores (Source: Tracxn)",
+    "website": "https://www.eatfit.in",
+    "category": "Cloud Kitchen",
+    "region": "India"
+  },
+  {
+    "name": "Slay Coffee",
+    "hq": "Bengaluru, India",
+    "outlets": 150,
+    "revenue": "₹65 Crores (Source: Tofler)",
+    "website": "https://www.drinkslay.com",
+    "category": "Cafe",
+    "region": "India"
+  },
+  {
+    "name": "Third Wave Coffee",
+    "hq": "Bengaluru, India",
+    "outlets": 100,
+    "revenue": "₹290 Crores (Source: Tofler)",
+    "website": "https://thirdwavecoffeeroasters.com",
+    "category": "Cafe",
+    "region": "India"
+  },
+  {
+    "name": "Biggies Burger",
+    "hq": "Bengaluru, India",
+    "outlets": 130,
+    "revenue": "₹75 Crores (Source: Tracxn)",
+    "website": "https://biggiesburger.in",
+    "category": "QSR",
+    "region": "India"
+  },
+  {
+    "name": "Rolls on Wheels",
+    "hq": "Bengaluru, India",
+    "outlets": 45,
+    "revenue": "₹42 Crores (Source: Tofler)",
+    "website": "https://rollsonwheels.com",
+    "category": "QSR",
+    "region": "India"
+  },
+  {
+    "name": "Faasos",
+    "hq": "Pune, India",
+    "outlets": 180,
+    "revenue": "₹295 Crores (Source: Tofler)",
+    "website": "https://www.faasos.com",
+    "category": "Cloud Kitchen",
+    "region": "India"
+  },
+  {
+    "name": "Keventers",
+    "hq": "New Delhi, India",
+    "outlets": 250,
+    "revenue": "₹240 Crores (Source: Tofler)",
+    "website": "https://keventers.com",
+    "category": "QSR",
+    "region": "India"
+  },
+  {
+    "name": "Frozen Bottle",
+    "hq": "Bengaluru, India",
+    "outlets": 110,
+    "revenue": "₹95 Crores (Source: Tofler)",
+    "website": "https://frozenbottle.com",
+    "category": "QSR",
+    "region": "India"
+  },
+  {
+    "name": "Taco Bell India (Burman Hospitality)",
+    "hq": "New Delhi, India",
+    "outlets": 120,
+    "revenue": "₹285 Crores (Source: Tofler)",
+    "website": "https://www.tacobell.co.in",
+    "category": "QSR",
+    "region": "India"
+  },
+  {
+    "name": "Potful",
+    "hq": "Bengaluru, India",
+    "outlets": 25,
+    "revenue": "₹35 Crores (Source: Tracxn)",
+    "website": "https://www.potful.in",
+    "category": "Cloud Kitchen",
+    "region": "India"
+  },
+  {
+    "name": "Ovenstory Pizza",
+    "hq": "Mumbai, India",
+    "outlets": 95,
+    "revenue": "₹160 Crores (Source: Tofler)",
+    "website": "https://www.ovenstory.in",
+    "category": "Cloud Kitchen",
+    "region": "India"
+  },
+  {
+    "name": "Behrouz Biryani",
+    "hq": "Mumbai, India",
+    "outlets": 200,
+    "revenue": "₹275 Crores (Source: Tofler)",
+    "website": "https://www.behrouzbiryani.com",
+    "category": "Cloud Kitchen",
+    "region": "India"
+  },
+  {
+    "name": "Jumboking",
+    "hq": "Mumbai, India",
+    "outlets": 115,
+    "revenue": "₹85 Crores (Source: Tofler)",
+    "website": "https://jumboking.co.in",
+    "category": "QSR",
+    "region": "India"
+  },
+  {
+    "name": "Wat-a-Burger",
+    "hq": "New Delhi, India",
+    "outlets": 70,
+    "revenue": "₹60 Crores (Source: Tracxn)",
+    "website": "https://www.wataburger.in",
+    "category": "QSR",
+    "region": "India"
+  },
+  {
+    "name": "Burger 28",
+    "hq": "Dubai, UAE",
+    "outlets": 12,
+    "revenue": "$8M USD (Source: Crunchbase)",
+    "website": "https://burger28.com",
+    "category": "QSR",
+    "region": "GCC"
+  },
+  {
+    "name": "Pickl",
+    "hq": "Dubai, UAE",
+    "outlets": 15,
+    "revenue": "$15M USD (Source: Crunchbase)",
+    "website": "https://eatpickl.com",
+    "category": "QSR",
+    "region": "GCC"
+  },
+  {
+    "name": "Operation: Falafel",
+    "hq": "Dubai, UAE",
+    "outlets": 20,
+    "revenue": "$22M USD (Source: Crunchbase)",
+    "website": "https://operationfalafel.com",
+    "category": "Fast Casual",
+    "region": "GCC"
+  },
+  {
+    "name": "Slider Station",
+    "hq": "Kuwait City, Kuwait",
+    "outlets": 8,
+    "revenue": "$12M USD (Source: Crunchbase)",
+    "website": "https://sliderstation.com",
+    "category": "Fast Casual",
+    "region": "GCC"
+  },
+  {
+    "name": "Coffee Planet",
+    "hq": "Dubai, UAE",
+    "outlets": 30,
+    "revenue": "$28M USD (Source: Crunchbase)",
+    "website": "https://coffeeplanet.com",
+    "category": "Cafe",
+    "region": "GCC"
+  },
+  {
+    "name": "Doh",
+    "hq": "Riyadh, Saudi Arabia",
+    "outlets": 10,
+    "revenue": "$6M USD (Source: Crunchbase)",
+    "website": "https://doh.sa",
+    "category": "Cafe",
+    "region": "GCC"
+  },
+  {
+    "name": "Barn's",
+    "hq": "Jeddah, Saudi Arabia",
+    "outlets": 250,
+    "revenue": "$32M USD (Source: Corporate Reports)",
+    "website": "https://barns.com.sa",
+    "category": "Cafe",
+    "region": "GCC"
+  },
+  {
+    "name": "HealthyU",
+    "hq": "Dubai, UAE",
+    "outlets": 7,
+    "revenue": "$4M USD (Source: Crunchbase)",
+    "website": "https://healthyuae.com",
+    "category": "Fast Casual",
+    "region": "GCC"
+  },
+  {
+    "name": "The Roastery",
+    "hq": "Riyadh, Saudi Arabia",
+    "outlets": 15,
+    "revenue": "$9M USD (Source: Crunchbase)",
+    "website": "https://roastery.sa",
+    "category": "Cafe",
+    "region": "GCC"
+  },
+  {
+    "name": "Shawarma Station",
+    "hq": "Kuwait City, Kuwait",
+    "outlets": 12,
+    "revenue": "$7M USD (Source: Crunchbase)",
+    "website": "https://shawarmastation.com",
+    "category": "QSR",
+    "region": "GCC"
+  },
+  {
+    "name": "Karak Gholam",
+    "hq": "Dubai, UAE",
+    "outlets": 18,
+    "revenue": "$11M USD (Source: Crunchbase)",
+    "website": "https://karakgholam.com",
+    "category": "Cafe",
+    "region": "GCC"
+  },
+  {
+    "name": "Mooyah Middle East",
+    "hq": "Dubai, UAE",
+    "outlets": 14,
+    "revenue": "$14M USD (Source: Crunchbase)",
+    "website": "https://mooyah.ae",
+    "category": "QSR",
+    "region": "GCC"
+  },
+  {
+    "name": "Bait Al Mandi",
+    "hq": "Dubai, UAE",
+    "outlets": 9,
+    "revenue": "$18M USD (Source: Crunchbase)",
+    "website": "https://baitalmandi.com",
+    "category": "Fast Casual",
+    "region": "GCC"
+  },
+  {
+    "name": "Circle Cafe",
+    "hq": "Dubai, UAE",
+    "outlets": 12,
+    "revenue": "$10M USD (Source: Crunchbase)",
+    "website": "https://circle-cafe.com",
+    "category": "Cafe",
+    "region": "GCC"
+  },
+  {
+    "name": "House of Grill",
+    "hq": "Riyadh, Saudi Arabia",
+    "outlets": 6,
+    "revenue": "$5M USD (Source: Crunchbase)",
+    "website": "https://houseofgrill.sa",
+    "category": "Fast Casual",
+    "region": "GCC"
+  },
+  {
+    "name": "Salt",
+    "hq": "Dubai, UAE",
+    "outlets": 15,
+    "revenue": "$25M USD (Source: Crunchbase)",
+    "website": "https://findsalt.com",
+    "category": "QSR",
+    "region": "GCC"
+  }
+]

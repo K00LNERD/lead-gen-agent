@@ -4,7 +4,7 @@ import os
 from datetime import datetime
 from typing import Any, Dict, List
 
-from langchain_openai import ChatOpenAI
+from langchain_google_genai import ChatGoogleGenerativeAI
 from langchain_core.prompts import ChatPromptTemplate
 from tavily import AsyncTavilyClient
 
@@ -18,17 +18,17 @@ logger = logging.getLogger(__name__)
 class BaseResearcher:
     def __init__(self):
         tavily_key = os.getenv("TAVILY_API_KEY")
-        openai_key = os.getenv("OPENAI_API_KEY")
+        gemini_key = os.getenv("GEMINI_API_KEY")
         
-        if not tavily_key or not openai_key:
-            raise ValueError("Missing API keys")
+        if not tavily_key or not gemini_key:
+            raise ValueError("Missing API keys (TAVILY_API_KEY or GEMINI_API_KEY)")
             
         self.tavily_client = AsyncTavilyClient(api_key=tavily_key)
-        self.llm = ChatOpenAI(
-            model="gpt-5.1",
+        self.llm = ChatGoogleGenerativeAI(
+            model="gemini-1.5-flash",
             temperature=0,
-            streaming=True,
-            api_key=openai_key
+            google_api_key=gemini_key,
+            max_retries=6
         )
         self.analyst_type = "base_researcher"
 

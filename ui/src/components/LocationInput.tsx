@@ -32,7 +32,7 @@ const LocationInput = ({ value, onChange, className }: LocationInputProps) => {
       return new Promise((resolve, reject) => {
         // Check if API key is available
         const apiKey = import.meta.env.VITE_GOOGLE_MAPS_API_KEY;
-        if (!apiKey) {
+        if (!apiKey || apiKey === 'your_google_maps_api_key_here' || apiKey.trim() === '') {
           console.warn('Google Maps API key not configured. Location autocomplete disabled.');
           reject(new Error('Google Maps API key not configured'));
           return;

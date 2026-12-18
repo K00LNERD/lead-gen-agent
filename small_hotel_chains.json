@@ -1,0 +1,242 @@
+[
+  {
+    "name": "Cygnett Hotels & Resorts",
+    "hq": "Gurgaon, India",
+    "properties": 35,
+    "revenue": "₹75 Crores (Source: Tracxn)",
+    "website": "https://www.cygnetthotels.com",
+    "segment": "Midscale"
+  },
+  {
+    "name": "Bloom Hotels",
+    "hq": "New Delhi, India",
+    "properties": 45,
+    "revenue": "₹280 Crores (Source: Tofler)",
+    "website": "https://staybloom.com",
+    "segment": "Budget"
+  },
+  {
+    "name": "Concept Hospitality (The Fern Hotels)",
+    "hq": "Mumbai, India",
+    "properties": 80,
+    "revenue": "₹295 Crores (Source: Zauba Corp)",
+    "website": "https://www.fernhotels.com",
+    "segment": "Midscale"
+  },
+  {
+    "name": "Sarovar Hotels & Resorts",
+    "hq": "Mumbai, India",
+    "properties": 95,
+    "revenue": "₹290 Crores (Source: Moneycontrol)",
+    "website": "https://www.sarovarhotels.com",
+    "segment": "Midscale"
+  },
+  {
+    "name": "Zone by The Park",
+    "hq": "Kolkata, India",
+    "properties": 12,
+    "revenue": "₹150 Crores (Source: VCCircle)",
+    "website": "https://www.zonebythepark.com",
+    "segment": "Business"
+  },
+  {
+    "name": "Justa Hotels & Resorts",
+    "hq": "New Delhi, India",
+    "properties": 20,
+    "revenue": "₹95 Crores (Source: Tracxn)",
+    "website": "https://www.justahotels.com",
+    "segment": "Boutique"
+  },
+  {
+    "name": "Fortune Park Hotels",
+    "hq": "Gurgaon, India",
+    "properties": 50,
+    "revenue": "₹275 Crores (Source: Tofler)",
+    "website": "https://www.fortunehotels.in",
+    "segment": "Midscale"
+  },
+  {
+    "name": "Lemon Tree Hotels (Red Fox Brand)",
+    "hq": "New Delhi, India",
+    "properties": 30,
+    "revenue": "₹250 Crores (Source: Moneycontrol)",
+    "website": "https://www.lemontreehotels.com",
+    "segment": "Budget"
+  },
+  {
+    "name": "Clarks Inn Group of Hotels",
+    "hq": "New Delhi, India",
+    "properties": 60,
+    "revenue": "₹180 Crores (Source: Zauba Corp)",
+    "website": "https://www.clarksinn.in",
+    "segment": "Midscale"
+  },
+  {
+    "name": "Sterling Holiday Resorts",
+    "hq": "Chennai, India",
+    "properties": 40,
+    "revenue": "₹298 Crores (Source: Tofler)",
+    "website": "https://www.sterlingholidays.com",
+    "segment": "Midscale"
+  },
+  {
+    "name": "Royal Orchid Hotels",
+    "hq": "Bengaluru, India",
+    "properties": 70,
+    "revenue": "₹285 Crores (Source: Moneycontrol)",
+    "website": "https://www.royalorchidhotels.com",
+    "segment": "Business"
+  },
+  {
+    "name": "Keys Hotels",
+    "hq": "Mumbai, India",
+    "properties": 25,
+    "revenue": "₹120 Crores (Source: Tracxn)",
+    "website": "https://www.keyshotels.com",
+    "segment": "Midscale"
+  },
+  {
+    "name": "Sayaji Hotels",
+    "hq": "Indore, India",
+    "properties": 15,
+    "revenue": "₹210 Crores (Source: Tofler)",
+    "website": "https://www.sayajihotels.com",
+    "segment": "Business"
+  },
+  {
+    "name": "Pride Hotels",
+    "hq": "Pune, India",
+    "properties": 22,
+    "revenue": "₹190 Crores (Source: Zauba Corp)",
+    "website": "https://www.pridehotel.com",
+    "segment": "Midscale"
+  },
+  {
+    "name": "Golden Tulip India",
+    "hq": "Gurgaon, India",
+    "properties": 18,
+    "revenue": "₹140 Crores (Source: Tracxn)",
+    "website": "https://www.goldentulip.com",
+    "segment": "Midscale"
+  },
+  {
+    "name": "Treebo Hotels",
+    "hq": "Bengaluru, India",
+    "properties": 500,
+    "revenue": "₹290 Crores (Source: VCCircle)",
+    "website": "https://www.treebo.com",
+    "segment": "Budget"
+  },
+  {
+    "name": "FabHotels",
+    "hq": "Gurgaon, India",
+    "properties": 600,
+    "revenue": "₹295 Crores (Source: Tofler)",
+    "website": "https://www.fabhotels.com",
+    "segment": "Budget"
+  },
+  {
+    "name": "IndiOne Hotels",
+    "hq": "Mumbai, India",
+    "properties": 10,
+    "revenue": "₹45 Crores (Source: Zauba Corp)",
+    "website": "https://www.tajhotels.com",
+    "segment": "Budget"
+  },
+  {
+    "name": "Ginger Hotels",
+    "hq": "Mumbai, India",
+    "properties": 80,
+    "revenue": "₹299 Crores (Source: Moneycontrol)",
+    "website": "https://www.gingerhotels.com",
+    "segment": "Budget"
+  },
+  {
+    "name": "Aveda Hotels",
+    "hq": "Kochi, India",
+    "properties": 6,
+    "revenue": "₹35 Crores (Source: Tracxn)",
+    "website": "https://www.avedahotels.com",
+    "segment": "Boutique"
+  },
+  {
+    "name": "Fortune Select",
+    "hq": "Gurgaon, India",
+    "properties": 12,
+    "revenue": "₹80 Crores (Source: Tofler)",
+    "website": "https://www.fortunehotels.in",
+    "segment": "Business"
+  },
+  {
+    "name": "Lemon Tree Connect",
+    "hq": "New Delhi, India",
+    "properties": 8,
+    "revenue": "₹55 Crores (Source: Zauba Corp)",
+    "website": "https://www.lemontreehotels.com",
+    "segment": "Midscale"
+  },
+  {
+    "name": "Vesta Hotels",
+    "hq": "Jaipur, India",
+    "properties": 7,
+    "revenue": "₹40 Crores (Source: Tracxn)",
+    "website": "https://www.vestahotels.in",
+    "segment": "Midscale"
+  },
+  {
+    "name": "Clarion Hotels India",
+    "hq": "New Delhi, India",
+    "properties": 9,
+    "revenue": "₹65 Crores (Source: Tofler)",
+    "website": "https://www.choicehotels.com",
+    "segment": "Midscale"
+  },
+  {
+    "name": "Comfort Inn India",
+    "hq": "New Delhi, India",
+    "properties": 15,
+    "revenue": "₹90 Crores (Source: Zauba Corp)",
+    "website": "https://www.choicehotels.com",
+    "segment": "Midscale"
+  },
+  {
+    "name": "Regenta Hotels",
+    "hq": "Ahmedabad, India",
+    "properties": 45,
+    "revenue": "₹260 Crores (Source: Moneycontrol)",
+    "website": "https://www.royalorchidhotels.com",
+    "segment": "Midscale"
+  },
+  {
+    "name": "Starlit Suites",
+    "hq": "Bengaluru, India",
+    "properties": 5,
+    "revenue": "₹32 Crores (Source: Tracxn)",
+    "website": "https://www.starlitsuites.com",
+    "segment": "Boutique"
+  },
+  {
+    "name": "Bloomrooms",
+    "hq": "New Delhi, India",
+    "properties": 12,
+    "revenue": "₹70 Crores (Source: Tofler)",
+    "website": "https://staybloom.com",
+    "segment": "Budget"
+  },
+  {
+    "name": "Lemon Tree Aura",
+    "hq": "New Delhi, India",
+    "properties": 6,
+    "revenue": "₹48 Crores (Source: Zauba Corp)",
+    "website": "https://www.lemontreehotels.com",
+    "segment": "Midscale"
+  },
+  {
+    "name": "The Fern Residency",
+    "hq": "Mumbai, India",
+    "properties": 25,
+    "revenue": "₹110 Crores (Source: Moneycontrol)",
+    "website": "https://www.fernhotels.com",
+    "segment": "Midscale"
+  }
+]

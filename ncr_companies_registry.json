@@ -1,0 +1,732 @@
+[
+  {
+    "company": "Haldiram India Private Ltd.",
+    "hq": "Noida, Uttar Pradesh",
+    "industry": "F&B"
+  },
+  {
+    "company": "Haldiram Marketing Pvt. Ltd.",
+    "hq": "Noida, Uttar Pradesh",
+    "industry": "F&B"
+  },
+  {
+    "company": "Jay Bharat Maruti Ltd.",
+    "hq": "Gurgaon, Haryana",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "JCBL India Private Limited",
+    "hq": "Mohali/NCR, Haryana",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Gulshan Polyols Limited",
+    "hq": "Delhi, Delhi",
+    "industry": "F&B"
+  },
+  {
+    "company": "Gulshan Chemicals Private Limited",
+    "hq": "Delhi, Delhi",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Gujarat Fluorochemicals Ltd.",
+    "hq": "Noida, Uttar Pradesh",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Gujarat Guardian Limited",
+    "hq": "Gurgaon, Haryana",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Gupta Metal Industries",
+    "hq": "Delhi, Delhi",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Jaguar Overseas Limited",
+    "hq": "Delhi, Delhi",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Jainco Buildcon Pvt. Ltd.",
+    "hq": "Delhi, Delhi",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Jasch Gauging Technologies Ltd.",
+    "hq": "Sonipat, Haryana",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Norisys Technology Ltd.",
+    "hq": "Noida, Uttar Pradesh",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Imperial Malts Limited",
+    "hq": "New Delhi, Delhi",
+    "industry": "F&B"
+  },
+  {
+    "company": "Delta Pure Water India Ltd.",
+    "hq": "Gurgaon, Haryana",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Anygraphics",
+    "hq": "Noida, Uttar Pradesh",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Adhunik Transport Organisation Ltd",
+    "hq": "New Delhi, Delhi",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Cliffton Metal Closers",
+    "hq": "Noida, Uttar Pradesh",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Krishna Packaging",
+    "hq": "Delhi, Delhi",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Kloeckner Pentaplast India Private Limited",
+    "hq": "Gurgaon, Haryana",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "LPS Bossard Pvt Ltd",
+    "hq": "Gurgaon, Haryana",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "JCL Infra Pvt. Ltd.",
+    "hq": "New Delhi, Delhi",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Nobel Corrugators Pvt. Ltd.",
+    "hq": "Noida, Uttar Pradesh",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Noida Power Company Limited",
+    "hq": "Noida, Uttar Pradesh",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Halwasiya & Sons Pvt. Ltd.",
+    "hq": "Delhi, Delhi",
+    "industry": "F&B"
+  },
+  {
+    "company": "Deep Blue Xpress Pvt. Ltd.",
+    "hq": "Delhi, Delhi",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "DCM Shriram Industries Ltd.",
+    "hq": "New Delhi, Delhi",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Hindusthan National Glass & Industries Limited",
+    "hq": "Jhajjar, Haryana",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Jatin Mehta Consultancy",
+    "hq": "Delhi, Delhi",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Noida Holdings Pvt. Ltd.",
+    "hq": "Noida, Uttar Pradesh",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Delhi Tourism & Transportation Development Corporation Ltd.",
+    "hq": "New Delhi, Delhi",
+    "industry": "HORECA"
+  },
+  {
+    "company": "Jakson & Company",
+    "hq": "Noida, Uttar Pradesh",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Living Luxuries",
+    "hq": "New Delhi, Delhi",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Deoleo India Pvt. Ltd.",
+    "hq": "Gurgaon, Haryana",
+    "industry": "F&B"
+  },
+  {
+    "company": "Jain Newtech LLP",
+    "hq": "Delhi, Delhi",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Gupta & Company Ltd.",
+    "hq": "Delhi, Delhi",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Krishnacaps",
+    "hq": "Meerut, Uttar Pradesh",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Kukil Kumar Agarwal and Company",
+    "hq": "Lucknow, Uttar Pradesh",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Nippon Data Systems Ltd.",
+    "hq": "Noida, Uttar Pradesh",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "NIIT Limited",
+    "hq": "Gurgaon, Haryana",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "NIC Legal World LLP",
+    "hq": "Noida, Uttar Pradesh",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Jamboree Education Private Ltd.",
+    "hq": "Delhi, Delhi",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Jaipuria School of Business",
+    "hq": "Ghaziabad, Uttar Pradesh",
+    "industry": "HORECA"
+  },
+  {
+    "company": "H L Kapoor Financial Consultants",
+    "hq": "Delhi, Delhi",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "H R Synergy",
+    "hq": "Delhi, Delhi",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "H. T. Legal",
+    "hq": "Delhi, Delhi",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Nine",
+    "hq": "Delhi, Delhi",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "NJG & Co.",
+    "hq": "Delhi, Delhi",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Jagannath International Management School",
+    "hq": "Delhi, Delhi",
+    "industry": "HORECA"
+  },
+  {
+    "company": "Jaideep & Co.",
+    "hq": "Delhi, Delhi",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "D D Enterprises",
+    "hq": "Lucknow, Uttar Pradesh",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "CM Educational Welfare Society",
+    "hq": "Gorakhpur, Uttar Pradesh",
+    "industry": "HORECA"
+  },
+  {
+    "company": "ACE Enterprises",
+    "hq": "Kanpur, Uttar Pradesh",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Jaipuria Institute of Management",
+    "hq": "Noida, Uttar Pradesh",
+    "industry": "HORECA"
+  },
+  {
+    "company": "Jaipuria Institute of Management",
+    "hq": "Delhi, Delhi",
+    "industry": "HORECA"
+  },
+  {
+    "company": "Delhi World Foundation",
+    "hq": "Delhi, Delhi",
+    "industry": "HORECA"
+  },
+  {
+    "company": "Deloitte Shared Services India LLP",
+    "hq": "Gurgaon, Haryana",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Hiregange & Associates",
+    "hq": "Gurgaon, Haryana",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Eazy ERP",
+    "hq": "Gurgaon, Haryana",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "DCM Young Entrepreneurs School",
+    "hq": "Delhi, Delhi",
+    "industry": "HORECA"
+  },
+  {
+    "company": "Deepak Kukreja & Associates",
+    "hq": "Delhi, Delhi",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Jatin Mehta",
+    "hq": "Delhi, Delhi",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Anand Swaroop",
+    "hq": "Delhi, Delhi",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Jai Kishan Garg",
+    "hq": "Delhi, Delhi",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Pankaj Saraogi",
+    "hq": "Noida, Uttar Pradesh",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Manu Arya",
+    "hq": "Delhi, Delhi",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "N K Gupta",
+    "hq": "Noida, Uttar Pradesh",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "P Rajendran",
+    "hq": "Gurgaon, Haryana",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Harish Kumar Saraf",
+    "hq": "Noida, Uttar Pradesh",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Suyash Raj Nahata",
+    "hq": "Delhi, Delhi",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Manoj Modi",
+    "hq": "Noida, Uttar Pradesh",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "P.R. Kumar",
+    "hq": "Noida, Uttar Pradesh",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "R G Arora",
+    "hq": "Gurgaon, Haryana",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Vibha Jain",
+    "hq": "Delhi, Delhi",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Saurabh Gupta",
+    "hq": "Delhi, Delhi",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Vikas Jain",
+    "hq": "Gurgaon, Haryana",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Rajiv Kapoor",
+    "hq": "Delhi, Delhi",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Bharat Singh Mehta",
+    "hq": "Delhi, Delhi",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Harish Taneja",
+    "hq": "Delhi, Delhi",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Manohar Lal Agarwal",
+    "hq": "Noida, Uttar Pradesh",
+    "industry": "F&B"
+  },
+  {
+    "company": "Ashish Agarwal",
+    "hq": "Noida, Uttar Pradesh",
+    "industry": "F&B"
+  },
+  {
+    "company": "Avisekh Kumar Sharma",
+    "hq": "Noida, Uttar Pradesh",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Devansh Jain",
+    "hq": "Gurgaon, Haryana",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Alok K Modi",
+    "hq": "Gurgaon, Haryana",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Pradeep Kumar Jain",
+    "hq": "Delhi, Delhi",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Aditi Pasari",
+    "hq": "Delhi, Delhi",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Vardaan Agarwal",
+    "hq": "Delhi, Delhi",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Jaideep Singh",
+    "hq": "Delhi, Delhi",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Pankaj Jain",
+    "hq": "Delhi, Delhi",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Naresh Jain",
+    "hq": "Delhi, Delhi",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Sharad Jaipuria",
+    "hq": "Delhi, Delhi",
+    "industry": "HORECA"
+  },
+  {
+    "company": "Subhajyoti Ray",
+    "hq": "Noida, Uttar Pradesh",
+    "industry": "HORECA"
+  },
+  {
+    "company": "Tapan Kumar Nayak",
+    "hq": "Ghaziabad, Uttar Pradesh",
+    "industry": "HORECA"
+  },
+  {
+    "company": "Yashpal Sahnan",
+    "hq": "Noida, Uttar Pradesh",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Naveen Goel",
+    "hq": "Noida, Uttar Pradesh",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Chetan Sharma",
+    "hq": "Kanpur, Uttar Pradesh",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Sanjay Jha",
+    "hq": "Delhi, Delhi",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Rohan Kaicker",
+    "hq": "Noida, Uttar Pradesh",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Vishal Shahi",
+    "hq": "Gorakhpur, Uttar Pradesh",
+    "industry": "HORECA"
+  },
+  {
+    "company": "Dinesh Joshi",
+    "hq": "Lucknow, Uttar Pradesh",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Manu Rastogi",
+    "hq": "Meerut, Uttar Pradesh",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Ajay Kumar Aggarwal",
+    "hq": "Delhi, Delhi",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Lalit Mohan Dhameja",
+    "hq": "Gurgaon, Haryana",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Nikhil Sardana",
+    "hq": "Delhi, Delhi",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Sumit Rao",
+    "hq": "Delhi, Delhi",
+    "industry": "F&B"
+  },
+  {
+    "company": "Pranav Gupta",
+    "hq": "Chandigarh/NCR, Haryana",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Kunal",
+    "hq": "Gurgaon, Haryana",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Pawan Bhardwaj",
+    "hq": "Jhajjar, Haryana",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Ashish Chaudhary",
+    "hq": "Gurgaon, Haryana",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Anupam Bansal",
+    "hq": "Delhi, Delhi",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Sajjan Kumar Jain",
+    "hq": "Gurgaon, Haryana",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Lokesh Jain",
+    "hq": "Gurgaon, Haryana",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Gurdarshan Aggarwal",
+    "hq": "Gurgaon, Haryana",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Gautam Jain",
+    "hq": "Delhi, Delhi",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Lalit Khaitan",
+    "hq": "Uttar Pradesh, Uttar Pradesh",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Hemant Sapra",
+    "hq": "Uttar Pradesh, Uttar Pradesh",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Rajesh Nigam",
+    "hq": "Uttar Pradesh, Uttar Pradesh",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Vivek Agarwala",
+    "hq": "Uttar Pradesh, Uttar Pradesh",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Chetan Sabharwal",
+    "hq": "Uttar Pradesh, Uttar Pradesh",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Atul Srivastava",
+    "hq": "Uttar Pradesh, Uttar Pradesh",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Hemant Kochar",
+    "hq": "Uttarakhand/NCR, Delhi",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Vineet Kumar Gupta",
+    "hq": "Uttarakhand/NCR, Delhi",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Sumit Aggarwal",
+    "hq": "Uttarakhand/NCR, Delhi",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Sanjeev Agrawal",
+    "hq": "Madhya Pradesh/NCR, Delhi",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Anupam Chouksey",
+    "hq": "Madhya Pradesh/NCR, Delhi",
+    "industry": "HORECA"
+  },
+  {
+    "company": "Mahesh Singhi",
+    "hq": "Maharashtra/NCR, Delhi",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Nitin Gupta",
+    "hq": "Maharashtra/NCR, Delhi",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Vijay Kumar Sharma",
+    "hq": "Maharashtra/NCR, Delhi",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Sunil Saraf",
+    "hq": "Delhi, Delhi",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Jatinder Singh",
+    "hq": "Delhi, Delhi",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Mili Dubey",
+    "hq": "Delhi, Delhi",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Arun Gupta",
+    "hq": "Delhi, Delhi",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Ramesh Jain",
+    "hq": "Delhi, Delhi",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Sudarsan Swamy Mangalagiri",
+    "hq": "Delhi, Delhi",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Ajit Chand Bothra",
+    "hq": "Delhi, Delhi",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Nasir Jamal",
+    "hq": "Delhi, Delhi",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Kumod Kumar",
+    "hq": "Delhi, Delhi",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Pranab Kumar Singh",
+    "hq": "Delhi, Delhi",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Madhu Sudan Vij",
+    "hq": "Delhi, Delhi",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Suvrat Khanna",
+    "hq": "Delhi, Delhi",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Naveen Seth",
+    "hq": "Delhi, Delhi",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Bharti Sood",
+    "hq": "Delhi, Delhi",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Pradeep Tandon",
+    "hq": "Delhi, Delhi",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Prateek Singh",
+    "hq": "Delhi, Delhi",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Bharat Bajaj",
+    "hq": "Delhi, Delhi",
+    "industry": "Manufacturing"
+  },
+  {
+    "company": "Atul K Thakur",
+    "hq": "Delhi, Delhi",
+    "industry": "Manufacturing"
+  }
+]
