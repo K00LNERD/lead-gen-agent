@@ -40,7 +40,7 @@ Extends the underlying multi-agent research pipeline with HostBooks-specific dom
 ## Project Structure
 
 ```text
-company-research-agent/
+lead-gen-agent/
 ├── server.py                        # HTTP server (port 3005) & API endpoints
 ├── radius_agent.py                  # 3-step AI radius scanner & revenue filter
 ├── lead_generation_dashboard.html   # B2B CRM & Radius Scanner frontend UI
